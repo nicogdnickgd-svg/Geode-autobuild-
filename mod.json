@@ -1,0 +1,13 @@
+{
+  "geode": "3.4.1",
+  "id": "miller1.geode.autodeco",
+  "version": "1.0.0",
+  "name": "Auto Deco AI",
+  "developer": "Miller-1",
+  "description": "Tell the AI what decoration you want; it places it. PC chat box + mobile prompt.",
+  "gd": { "win": "2.206", "android": "2.206", "mac": "2.206", "ios": "2.206" },
+  "settings": {
+    "enable-hotkey": { "type": "bool", "default": true, "name": "Enable hotkey (F8)" },
+    "max-objects-per-command": { "type": "int", "default": 200, "min": 1, "max": 2000, "name": "Max objects per command" }
+  }
+}
